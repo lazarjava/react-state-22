@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/static/css/main.45f1b7fa.css",
+    "main.js": "/static/js/main.0f980541.js",
+    "static/media/Fitness.png": "/static/media/Fitness.3768b73cde4751962ef7.png",
+    "static/media/Login.jpeg": "/static/media/Login.90172df20b21ff840da6.jpeg",
+    "static/media/gym.jpg": "/static/media/gym.e9381a4a7bb9f558780e.jpg",
+    "static/media/Registor.jpg": "/static/media/Registor.cdb6558bbbd28529860b.jpg",
+    "index.html": "/index.html",
+    "main.45f1b7fa.css.map": "/static/css/main.45f1b7fa.css.map",
+    "main.0f980541.js.map": "/static/js/main.0f980541.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.45f1b7fa.css",
+    "static/js/main.0f980541.js"
+  ]
+}
